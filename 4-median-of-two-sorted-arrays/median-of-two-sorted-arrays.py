@@ -1,11 +1,11 @@
 class Solution:
     def findMedianSortedArrays(self, nums1: list[int], nums2: list[int]) -> float:
+        if len(nums1) > len(nums2):
+            nums1, nums2 = nums2, nums1
+
         n1 = len(nums1)
         n2 = len(nums2)
-        
-        if n1 > n2:
-            return self.findMedianSortedArrays(nums2, nums1)
-        
+
         n = n1 + n2
         left = (n1 + n2 + 1) // 2
         low = 0
