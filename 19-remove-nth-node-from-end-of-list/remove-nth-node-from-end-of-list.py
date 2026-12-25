@@ -10,8 +10,6 @@ class Solution:
         while n:
             fs=fs.next
             n-=1
-        if not fs:
-            return head.next
         while fs.next:
             sl=sl.next
             fs=fs.next
